@@ -1,4 +1,4 @@
-# WiFiScanner Pro - Infinity Edition
+# WiFiScanner- Infinity Edition
 
 Outil personnel pour analyser, tester et maîtriser mes réseaux WiFi (Kali Linux).
 
